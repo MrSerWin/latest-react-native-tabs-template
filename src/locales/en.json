@@ -1,0 +1,35 @@
+{
+  "common": {
+    "appName": "React Native Starter",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "home": {
+    "title": "Home Screen",
+    "welcome": "Welcome to React Native Starter Template!",
+    "description": "This is a production-ready template with Redux, theming, and i18n support.",
+    "counterDemo": "Counter Demo",
+    "goToSettings": "Go to Settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "darkMode": "Dark Mode",
+    "language": "Language",
+    "about": "About",
+    "version": "Version"
+  },
+  "counter": {
+    "title": "Counter",
+    "increment": "Increment",
+    "decrement": "Decrement",
+    "reset": "Reset",
+    "currentValue": "Current Value"
+  }
+}

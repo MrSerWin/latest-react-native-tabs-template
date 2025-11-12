@@ -1,0 +1,35 @@
+{
+  "common": {
+    "appName": "Plantilla React Native",
+    "ok": "Aceptar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "home": {
+    "title": "Pantalla Principal",
+    "welcome": "¡Bienvenido a la Plantilla React Native Starter!",
+    "description": "Esta es una plantilla lista para producción con Redux, temas y soporte i18n.",
+    "counterDemo": "Demo del Contador",
+    "goToSettings": "Ir a Configuración"
+  },
+  "settings": {
+    "title": "Configuración",
+    "theme": "Tema",
+    "darkMode": "Modo Oscuro",
+    "language": "Idioma",
+    "about": "Acerca de",
+    "version": "Versión"
+  },
+  "counter": {
+    "title": "Contador",
+    "increment": "Incrementar",
+    "decrement": "Decrementar",
+    "reset": "Reiniciar",
+    "currentValue": "Valor Actual"
+  }
+}
